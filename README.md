@@ -1,21 +1,13 @@
-### Hi there 👋
+### Hi, I'm Sviatoslav 👋
 
-- I'm interested in automating everything and cloud-native
-- I'm working with Kubernetes
-- I'm using Go and Python as main languages
-- I'm currently working on [helmwave](https://github.com/helmwave/helmwave)
-- How to reach me: [telegram](https://t.me/r3nic1e), [linkedin](https://www.linkedin.com/in/r3nic1e/)
-- Prior hobby was improving smart home setup (homeassistant, rpi, nomad, consul, vault, traefik)
-- It's all about the YAML
+Infrastructure engineer based in Portugal. I run Kubernetes and Terraform at scale,
+and I build tools that let AI coding agents work on infrastructure safely.
 
-## My stack
+**Now**
+- Running production infrastructure: Kubernetes with Flux, Terraform/Terragrunt with Atlantis, Vault
+- Working on [helmwave](https://github.com/helmwave/helmwave): a declarative way to deploy many Helm releases
+- Building AI agent tooling
 
-- Cloud Providers: GCP, Azure, SberCloud
-- IaC: Terraform, Ansible
-- Security: HashiCorp Vault
-- CI Providers: GitLab CI, GitHub Actions
-- Programming: GoLang, Python
+**Stack:** AWS, GCP · Kubernetes, Flux, Helm · Terraform, Terragrunt, Atlantis, Ansible, Packer · Vault · Tailscale · Prometheus, VictoriaMetrics, Grafana · Go, Python
 
-## Some GitHub stats:
-
-![](https://github-readme-stats.vercel.app/api?username=r3nic1e&show_icons=true&count_private=true&include_all_commits=true&line_height=25&theme=synthwave)
+**Contact:** [Telegram](https://t.me/r3nic1e) · [LinkedIn](https://www.linkedin.com/in/r3nic1e/)
